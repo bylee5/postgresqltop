@@ -1,0 +1,29 @@
+; postgresqltop 서버 목록 예시. ~/.postgresqltop.ini 로 복사한 뒤 수정하세요.
+;   cp postgresqltop.ini.example ~/.postgresqltop.ini && postgresqltop --list
+;   (Windows: Copy-Item postgresqltop.ini.example ~\.postgresqltop.ini)
+; 비밀번호는 이 파일에 쓰지 않습니다 (password 키가 있으면 오류).
+; POSTGRESQLTOP_PASSWORD_<NAME> 환경변수, password_env, keyring, PGPASSWORD, ~/.pgpass,
+; 또는 서버가 요구할 때 터미널 입력으로 넘깁니다.
+; user가 없으면 libpq 기본값(PGUSER 또는 OS 사용자)으로 접속합니다.
+
+[defaults]
+interval = 2
+user = monitor            ; 모든 서버의 기본 사용자 (pg_monitor 역할 권장)
+dbname = postgres         ; I, P, V 모드는 이 데이터베이스의 테이블 / 확장을 봅니다
+sslmode = prefer
+; default = prod          ; 인자 없이 실행했을 때 접속할 서버 또는 그룹
+
+[server:prod-primary]
+server = pg-primary.example.com:5432
+groups = prod
+expand = replicas         ; 붙어 있는 스트리밍 스탠바이마다 따로 모니터링
+
+[server:prod-dw]
+server = postgresql://etl@dw1.example.com/warehouse?sslmode=require
+groups = prod, analytics
+password_env = DW_PW      ; 이 서버의 비밀번호를 읽을 환경변수
+params = sslrootcert=/etc/ssl/dw-ca.crt target_session_attrs=any
+
+[server:local]
+server = /var/run/postgresql   ; 유닉스 소켓 (peer 인증)
+user =                    ; 빈 값 = 기본 user 대신 libpq 기본값 (OS 사용자)

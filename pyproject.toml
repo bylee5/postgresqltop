@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "postgresqltop"
+version = "0.1.0"
+description = "innotop-style real-time TUI monitor for PostgreSQL"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = [
+    "psycopg[binary]>=3.1",
+    "windows-curses>=2.3; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+keyring = ["keyring>=23"]
+
+[project.scripts]
+postgresqltop = "postgresqltop.cli:main"
+
+[tool.setuptools]
+packages = ["postgresqltop"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
