@@ -5,19 +5,14 @@
 innotop처럼 대문자 키 하나로 모드를 전환하고, 실행 중인 쿼리와 블로킹 체인을 보고, 문제 백엔드의 쿼리를 바로 취소하거나 연결을 끊을 수 있습니다.
 TSV를 출력하는 비대화형(batch) 모드도 있습니다. PostgreSQL 10 이상을 지원합니다.
 
-```
- postgresqltop  [L] Blocking & Lock Waits  │ server 1/1: localhost:5416  │ every 2s  │ 15:37:10
-localhost:5432 │ PostgreSQL 16.4 │ primary │ up 2m10s │ conns 15/100 (15.0%) client 11 active 7 idle-in-tx 1 │ shared_buffers 128.0M hit 99.9%
-tps 80.7 (commit 80.7 rollback 0) │ tup/s ret 2.90M fetch 768 ins 7.0 upd 7.0 del 0 │ temp 0B/s │ deadlocks/s 0
-blks/s read 0 hit 39.2k (100.0%) │ WAL 5.6K/s │ checkpoints/min 0 │ buffers/s ckpt 0 clean 0 backend 0 alloc 0
-longest xact 15s query 14s │ lock waits 3 │ oldest xmin age 1322 │ xid age 2071 (0.0%) │ autovacuum 0 │ replicas 0
- 4 backends in 1 blocking chains (head blocker first) │ deadlocks/s 0 ──────────────────────────────────────────────
-PID         BlkBy Blocking    Time State      Wait                  LockType      Mode           Target     Query
-94                       3    5.4s idle in tx Client:ClientRead                                             UPDATE hot SET v = v + 1 WHERE id = 1
-  └ 96         94        2    5.5s active     Lock:transactionid    transactionid ShareLock      xid 2032   UPDATE hot SET v = v + 1 WHERE id = 1
-    └ 97       96             5.4s active     Lock:tuple            tuple         ExclusiveLock  hot (0,18) UPDATE hot SET v = v + 1 WHERE id = 1
-    └ 95    96,97             5.2s active     Lock:tuple            tuple         ExclusiveLock  hot (0,18) UPDATE hot SET v = v + 1 WHERE id = 1
-```
+![Q 모드: 실행 중인 쿼리 목록 (오래 걸린 순, 막힌 백엔드는 빨간색, 선택한 백엔드는 k로 종료 / x로 쿼리 취소)](docs/screenshots/queries.svg)
+
+![L 모드: 원인 백엔드(head blocker)부터 그린 블로킹 트리와 기다리는 락의 종류·모드·대상](docs/screenshots/blocking.svg)
+
+![A 모드: 여러 서버를 한 화면에, 응답하지 않는 서버는 DOWN](docs/screenshots/overview.svg)
+
+<sub>스크린샷은 `scripts/loadgen.py`로 데모 부하를 건 테스트 서버(PostgreSQL 16, 17)에서 `scripts/screenshots.py`로 만든 것입니다.
+터미널을 캡처하지 않고 TUI와 같은 화면 버퍼를 그대로 SVG로 옮겨서 색과 정렬이 실제 화면과 같습니다.</sub>
 
 ## 모드
 
@@ -307,6 +302,12 @@ python scripts/loadgen.py "postgresql://postgres:PASSWORD@db1:5432"
 블로킹은 쉬었다 생겼다를 반복하므로 L·T 모드가 잠시 비어 있으면 몇 초 기다리면 됩니다.
 다른 터미널에서 `postgresqltop -d postgresqltop_demo -i 1 -m L`로 보면 됩니다(I·V 모드는 `-d`로 데모 DB에 접속해야 보입니다).
 `--drop` 없이 끝냈다면 `DROP DATABASE postgresqltop_demo WITH (FORCE);`로 지웁니다.
+
+README 스크린샷은 부하를 건 상태에서 다음처럼 다시 만들 수 있습니다(첫 서버로 Q·L 모드, 모든 서버로 A 모드를 `docs/screenshots/*.svg`로 저장).
+
+```sh
+python scripts/screenshots.py pg-prod-1=postgres@localhost:5416 pg-prod-2=postgres@localhost:5417
+```
 
 ## 테스트
 

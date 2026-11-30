@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1473" height="256" viewBox="0 0 1473 256" role="img" aria-label="postgresqltop — All Servers">
+<rect width="100%" height="100%" rx="8" fill="#1e1e1e"/>
+<rect width="100%" height="30" rx="8" fill="#2d2d2d"/>
+<rect y="22" width="100%" height="8" fill="#2d2d2d"/>
+<circle cx="20" cy="15.0" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="15.0" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="15.0" r="6" fill="#27c93f"/>
+<text x="736" y="19.5" fill="#9d9d9d" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="13" text-anchor="middle">postgresqltop — All Servers</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="14">
+<rect x="14.0" y="44" width="126.0" height="18" fill="#23d18b"/>
+<text x="22.4" y="57.7" fill="#000000" font-weight="bold" textLength="109.2" lengthAdjust="spacingAndGlyphs">postgresqltop</text>
+<rect x="140.0" y="44" width="8.4" height="18" fill="#808080"/>
+<rect x="148.4" y="44" width="126.0" height="18" fill="#808080"/>
+<text x="148.4" y="57.7" fill="#cccccc" font-weight="bold" textLength="25.2" lengthAdjust="spacingAndGlyphs">[A]</text>
+<text x="182.0" y="57.7" fill="#cccccc" font-weight="bold" textLength="25.2" lengthAdjust="spacingAndGlyphs">All</text>
+<text x="215.6" y="57.7" fill="#cccccc" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">Servers</text>
+<rect x="274.4" y="44" width="1184.4" height="18" fill="#808080"/>
+<text x="291.2" y="57.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="308.0" y="57.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="324.8" y="57.7" fill="#cccccc" textLength="58.8" lengthAdjust="spacingAndGlyphs">servers</text>
+<text x="400.4" y="57.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="417.2" y="57.7" fill="#cccccc" textLength="42.0" lengthAdjust="spacingAndGlyphs">every</text>
+<text x="467.6" y="57.7" fill="#cccccc" textLength="16.8" lengthAdjust="spacingAndGlyphs">2s</text>
+<text x="14.0" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="30.8" y="75.7" fill="#29b8db" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">servers</text>
+<text x="98.0" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="114.8" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">2</text>
+<text x="131.6" y="75.7" fill="#29b8db" font-weight="bold" textLength="16.8" lengthAdjust="spacingAndGlyphs">up</text>
+<text x="156.8" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="173.6" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="190.4" y="75.7" fill="#29b8db" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs">down</text>
+<text x="232.4" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="249.2" y="75.7" fill="#29b8db" font-weight="bold" textLength="42.0" lengthAdjust="spacingAndGlyphs">total</text>
+<text x="299.6" y="75.7" fill="#29b8db" font-weight="bold" textLength="25.2" lengthAdjust="spacingAndGlyphs">tps</text>
+<text x="333.2" y="75.7" fill="#29b8db" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs">76.0</text>
+<text x="375.2" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="392.0" y="75.7" fill="#29b8db" font-weight="bold" textLength="42.0" lengthAdjust="spacingAndGlyphs">conns</text>
+<text x="442.4" y="75.7" fill="#29b8db" font-weight="bold" textLength="16.8" lengthAdjust="spacingAndGlyphs">30</text>
+<text x="467.6" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="484.4" y="75.7" fill="#29b8db" font-weight="bold" textLength="33.6" lengthAdjust="spacingAndGlyphs">lock</text>
+<text x="526.4" y="75.7" fill="#29b8db" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">waiting</text>
+<text x="593.6" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">6</text>
+<text x="610.4" y="75.7" fill="#29b8db" font-weight="bold" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="627.2" y="75.7" fill="#29b8db" font-weight="bold" textLength="25.2" lengthAdjust="spacingAndGlyphs">max</text>
+<text x="660.8" y="75.7" fill="#29b8db" font-weight="bold" textLength="92.4" lengthAdjust="spacingAndGlyphs">replication</text>
+<text x="761.6" y="75.7" fill="#29b8db" font-weight="bold" textLength="25.2" lengthAdjust="spacingAndGlyphs">lag</text>
+<text x="795.2" y="75.7" fill="#29b8db" font-weight="bold" textLength="25.2" lengthAdjust="spacingAndGlyphs">n/a</text>
+<text x="14.0" y="93.7" fill="#29b8db" textLength="42.0" lengthAdjust="spacingAndGlyphs">DOWN:</text>
+<text x="64.4" y="93.7" fill="#29b8db" textLength="42.0" lengthAdjust="spacingAndGlyphs">pg-dr</text>
+<text x="22.4" y="111.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="39.2" y="111.7" fill="#cccccc" textLength="58.8" lengthAdjust="spacingAndGlyphs">servers</text>
+<text x="106.4" y="111.7" fill="#cccccc" textLength="50.4" lengthAdjust="spacingAndGlyphs">(Enter</text>
+<text x="165.2" y="111.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">=</text>
+<text x="182.0" y="111.7" fill="#cccccc" textLength="33.6" lengthAdjust="spacingAndGlyphs">open</text>
+<text x="224.0" y="111.7" fill="#cccccc" textLength="58.8" lengthAdjust="spacingAndGlyphs">server,</text>
+<text x="291.2" y="111.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">w</text>
+<text x="308.0" y="111.7" fill="#cccccc" textLength="8.4" lengthAdjust="spacingAndGlyphs">=</text>
+<text x="324.8" y="111.7" fill="#cccccc" textLength="33.6" lengthAdjust="spacingAndGlyphs">pick</text>
+<text x="366.8" y="111.7" fill="#cccccc" textLength="58.8" lengthAdjust="spacingAndGlyphs">server)</text>
+<text x="434.0" y="111.7" fill="#cccccc" textLength="1024.8" lengthAdjust="spacingAndGlyphs">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</text>
+<text x="14.0" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="50.4" lengthAdjust="spacingAndGlyphs">Server</text>
+<text x="240.8" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="33.6" lengthAdjust="spacingAndGlyphs">Role</text>
+<text x="316.4" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="58.8" lengthAdjust="spacingAndGlyphs">Version</text>
+<text x="434.0" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="16.8" lengthAdjust="spacingAndGlyphs">Up</text>
+<text x="492.8" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="42.0" lengthAdjust="spacingAndGlyphs">Conns</text>
+<text x="585.2" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="25.2" lengthAdjust="spacingAndGlyphs">TPS</text>
+<text x="618.8" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="50.4" lengthAdjust="spacingAndGlyphs">Active</text>
+<text x="677.6" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="50.4" lengthAdjust="spacingAndGlyphs">IdleTx</text>
+<text x="736.4" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="42.0" lengthAdjust="spacingAndGlyphs">LockW</text>
+<text x="803.6" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="33.6" lengthAdjust="spacingAndGlyphs">Hit%</text>
+<text x="870.8" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="42.0" lengthAdjust="spacingAndGlyphs">WAL/s</text>
+<text x="929.6" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="50.4" lengthAdjust="spacingAndGlyphs">LongTx</text>
+<text x="1022.0" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="25.2" lengthAdjust="spacingAndGlyphs">Lag</text>
+<text x="1064.0" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="50.4" lengthAdjust="spacingAndGlyphs">XidAge</text>
+<text x="1122.8" y="129.7" fill="#cccccc" font-weight="bold" text-decoration="underline" textLength="50.4" lengthAdjust="spacingAndGlyphs">Status</text>
+<rect x="14.0" y="134" width="1444.8" height="18" fill="#f5f543"/>
+<text x="14.0" y="147.7" fill="#1e1e1e" textLength="75.6" lengthAdjust="spacingAndGlyphs">pg-prod-1</text>
+<text x="240.8" y="147.7" fill="#1e1e1e" textLength="58.8" lengthAdjust="spacingAndGlyphs">primary</text>
+<text x="316.4" y="147.7" fill="#1e1e1e" textLength="42.0" lengthAdjust="spacingAndGlyphs">16.16</text>
+<text x="408.8" y="147.7" fill="#1e1e1e" textLength="42.0" lengthAdjust="spacingAndGlyphs">4m00s</text>
+<text x="484.4" y="147.7" fill="#1e1e1e" textLength="50.4" lengthAdjust="spacingAndGlyphs">15/100</text>
+<text x="576.8" y="147.7" fill="#1e1e1e" textLength="33.6" lengthAdjust="spacingAndGlyphs">37.9</text>
+<text x="660.8" y="147.7" fill="#1e1e1e" textLength="8.4" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="719.6" y="147.7" fill="#1e1e1e" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="770.0" y="147.7" fill="#1e1e1e" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="795.2" y="147.7" fill="#1e1e1e" textLength="42.0" lengthAdjust="spacingAndGlyphs">100.0</text>
+<text x="879.2" y="147.7" fill="#1e1e1e" textLength="33.6" lengthAdjust="spacingAndGlyphs">553B</text>
+<text x="938.0" y="147.7" fill="#1e1e1e" textLength="42.0" lengthAdjust="spacingAndGlyphs">2m55s</text>
+<text x="1089.2" y="147.7" fill="#1e1e1e" textLength="25.2" lengthAdjust="spacingAndGlyphs">802</text>
+<text x="1122.8" y="147.7" fill="#1e1e1e" textLength="16.8" lengthAdjust="spacingAndGlyphs">ok</text>
+<text x="14.0" y="165.7" fill="#f5f543" textLength="75.6" lengthAdjust="spacingAndGlyphs">pg-prod-2</text>
+<text x="240.8" y="165.7" fill="#f5f543" textLength="58.8" lengthAdjust="spacingAndGlyphs">primary</text>
+<text x="316.4" y="165.7" fill="#f5f543" textLength="42.0" lengthAdjust="spacingAndGlyphs">17.12</text>
+<text x="408.8" y="165.7" fill="#f5f543" textLength="42.0" lengthAdjust="spacingAndGlyphs">3m39s</text>
+<text x="484.4" y="165.7" fill="#f5f543" textLength="50.4" lengthAdjust="spacingAndGlyphs">15/100</text>
+<text x="576.8" y="165.7" fill="#f5f543" textLength="33.6" lengthAdjust="spacingAndGlyphs">38.1</text>
+<text x="660.8" y="165.7" fill="#f5f543" textLength="8.4" lengthAdjust="spacingAndGlyphs">7</text>
+<text x="719.6" y="165.7" fill="#f5f543" textLength="8.4" lengthAdjust="spacingAndGlyphs">1</text>
+<text x="770.0" y="165.7" fill="#f5f543" textLength="8.4" lengthAdjust="spacingAndGlyphs">3</text>
+<text x="795.2" y="165.7" fill="#f5f543" textLength="42.0" lengthAdjust="spacingAndGlyphs">100.0</text>
+<text x="879.2" y="165.7" fill="#f5f543" textLength="33.6" lengthAdjust="spacingAndGlyphs">616B</text>
+<text x="938.0" y="165.7" fill="#f5f543" textLength="42.0" lengthAdjust="spacingAndGlyphs">2m55s</text>
+<text x="1089.2" y="165.7" fill="#f5f543" textLength="25.2" lengthAdjust="spacingAndGlyphs">802</text>
+<text x="1122.8" y="165.7" fill="#f5f543" textLength="16.8" lengthAdjust="spacingAndGlyphs">ok</text>
+<text x="14.0" y="183.7" fill="#f14c4c" font-weight="bold" textLength="42.0" lengthAdjust="spacingAndGlyphs">pg-dr</text>
+<text x="1122.8" y="183.7" fill="#f14c4c" font-weight="bold" textLength="42.0" lengthAdjust="spacingAndGlyphs">DOWN:</text>
+<text x="1173.2" y="183.7" fill="#f14c4c" font-weight="bold" textLength="50.4" lengthAdjust="spacingAndGlyphs">cannot</text>
+<text x="1232.0" y="183.7" fill="#f14c4c" font-weight="bold" textLength="67.2" lengthAdjust="spacingAndGlyphs">connect:</text>
+<text x="1307.6" y="183.7" fill="#f14c4c" font-weight="bold" textLength="84.0" lengthAdjust="spacingAndGlyphs">connection</text>
+<text x="1400.0" y="183.7" fill="#f14c4c" font-weight="bold" textLength="58.8" lengthAdjust="spacingAndGlyphs">timeout</text>
+<text x="14.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">Q</text>
+<text x="30.8" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">T</text>
+<text x="47.6" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">L</text>
+<text x="64.4" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">W</text>
+<text x="81.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">S</text>
+<text x="98.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">B</text>
+<text x="114.8" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">R</text>
+<text x="131.6" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">I</text>
+<text x="148.4" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">P</text>
+<text x="165.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">D</text>
+<text x="182.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">V</text>
+<text x="198.8" y="237.7" fill="#808080" textLength="16.8" lengthAdjust="spacingAndGlyphs">A:</text>
+<text x="224.0" y="237.7" fill="#808080" textLength="42.0" lengthAdjust="spacingAndGlyphs">modes</text>
+<text x="274.4" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="291.2" y="237.7" fill="#808080" textLength="16.8" lengthAdjust="spacingAndGlyphs">↑↓</text>
+<text x="316.4" y="237.7" fill="#808080" textLength="50.4" lengthAdjust="spacingAndGlyphs">select</text>
+<text x="375.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="392.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">⏎</text>
+<text x="408.8" y="237.7" fill="#808080" textLength="50.4" lengthAdjust="spacingAndGlyphs">detail</text>
+<text x="467.6" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="484.4" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">k</text>
+<text x="501.2" y="237.7" fill="#808080" textLength="33.6" lengthAdjust="spacingAndGlyphs">kill</text>
+<text x="543.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">x</text>
+<text x="560.0" y="237.7" fill="#808080" textLength="50.4" lengthAdjust="spacingAndGlyphs">cancel</text>
+<text x="618.8" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="635.6" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">f</text>
+<text x="652.4" y="237.7" fill="#808080" textLength="50.4" lengthAdjust="spacingAndGlyphs">filter</text>
+<text x="711.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="728.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">&lt;</text>
+<text x="744.8" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">&gt;</text>
+<text x="761.6" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">r</text>
+<text x="778.4" y="237.7" fill="#808080" textLength="33.6" lengthAdjust="spacingAndGlyphs">sort</text>
+<text x="820.4" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="837.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">i</text>
+<text x="854.0" y="237.7" fill="#808080" textLength="33.6" lengthAdjust="spacingAndGlyphs">idle</text>
+<text x="896.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="912.8" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">s</text>
+<text x="929.6" y="237.7" fill="#808080" textLength="67.2" lengthAdjust="spacingAndGlyphs">interval</text>
+<text x="1005.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="1022.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">p</text>
+<text x="1038.8" y="237.7" fill="#808080" textLength="42.0" lengthAdjust="spacingAndGlyphs">pause</text>
+<text x="1089.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="1106.0" y="237.7" fill="#808080" textLength="25.2" lengthAdjust="spacingAndGlyphs">n/w</text>
+<text x="1139.6" y="237.7" fill="#808080" textLength="50.4" lengthAdjust="spacingAndGlyphs">server</text>
+<text x="1198.4" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="1215.2" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">?</text>
+<text x="1232.0" y="237.7" fill="#808080" textLength="33.6" lengthAdjust="spacingAndGlyphs">help</text>
+<text x="1274.0" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
+<text x="1290.8" y="237.7" fill="#808080" textLength="8.4" lengthAdjust="spacingAndGlyphs">q</text>
+<text x="1307.6" y="237.7" fill="#808080" textLength="33.6" lengthAdjust="spacingAndGlyphs">quit</text>
+</g></svg>
